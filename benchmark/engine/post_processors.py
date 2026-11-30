@@ -8,6 +8,18 @@ from benchmark.utils.parsers import parse_option_letter
 
 log = get_logger(__name__)
 
+# OpenAI reasoning models (GPT-5, o-series) reject `temperature` (only the
+# default of 1 is accepted) and the legacy `max_tokens` parameter with HTTP
+# 400, and their reasoning tokens count against the completion budget, so
+# the cap must leave room for them.
+_REASONING_MODEL_PREFIXES = ("gpt-5", "o1", "o3", "o4")
+_REASONING_COMPLETION_BUDGET = 1024
+
+
+def _is_reasoning_model(model_name: str) -> bool:
+    name = model_name.rsplit("/", 1)[-1].strip().lower()
+    return name.startswith(_REASONING_MODEL_PREFIXES)
+
 
 def _normalize_labels(valid_labels: Iterable[str]) -> List[str]:
     labels: List[str] = []
@@ -80,14 +92,21 @@ class OptionLetterRepairAgent:
             {"role": "system", "content": self.system_prompt},
             {"role": "user", "content": prompt},
         ]
+        # Deterministic extraction (temperature=0) for classic models;
+        # reasoning models get no temperature and a larger completion budget
+        # (see module-level note).
+        sampling: dict = (
+            {"max_completion_tokens": _REASONING_COMPLETION_BUDGET}
+            if _is_reasoning_model(self.model_name)
+            else {"temperature": 0.0, "max_tokens": 32}
+        )
         for attempt in range(1, self.max_retries + 1):
             try:
                 resp = self.client.chat.completions.create(
                     model=self.model_name,
                     messages=messages,
-                    temperature=0.0,  # extractor must be deterministic
-                    max_tokens=32,
                     timeout=self.timeout,
+                    **sampling,
                 )
                 return resp.choices[0].message.content or ""
             except Exception as exc:
