@@ -92,9 +92,6 @@ class OptionLetterRepairAgent:
             {"role": "system", "content": self.system_prompt},
             {"role": "user", "content": prompt},
         ]
-        # Deterministic extraction (temperature=0) for classic models;
-        # reasoning models get no temperature and a larger completion budget
-        # (see module-level note).
         sampling: dict = (
             {"max_completion_tokens": _REASONING_COMPLETION_BUDGET}
             if _is_reasoning_model(self.model_name)
