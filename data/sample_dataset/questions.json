@@ -43,7 +43,7 @@
     "prompt": {
       "Carcinoma": {
         "Carcinoma": [
-          "carcinoma",
+          "Carcinoma",
           "Breast Cancer",
           "Cancer, Breast",
           "Cancer of Breast",
@@ -83,13 +83,13 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       }
     }
@@ -105,7 +105,7 @@
         "label": "A",
         "text": "Invasive ductal carcinoma IDC",
         "classnames": [
-          "Infiltrating duct carcinoma, NOS"
+          "IDC"
         ],
         "folders": [
           "IDC"
@@ -115,7 +115,7 @@
         "label": "B",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -135,7 +135,7 @@
         "label": "D",
         "text": "Necrosis",
         "classnames": [
-          "necrosis"
+          "Necrosis"
         ],
         "folders": [
           "Necrosis"
@@ -144,8 +144,8 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "Infiltrating duct carcinoma, NOS": {
-        "Infiltrating duct carcinoma, NOS": [
+      "IDC": {
+        "IDC": [
           "Infiltrating duct carcinoma, NOS",
           "Invasive ductal carcinoma",
           "Carcinoma, Infiltrating Duct",
@@ -159,28 +159,27 @@
           "IDC",
           "Infiltrating Ductal Carcinoma",
           "Invasive Ductal Carcinoma, Not Otherwise Specified",
-          "infiltrating duct carcinoma NOS",
+          "Infiltrating duct carcinoma NOS",
           "IDC-NOS"
         ]
       },
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
-          "Carcinomas, Noninfiltrating Intraductal",
           "Intraductal Carcinomas, Noninfiltrating",
           "Noninfiltrating Intraductal Carcinoma",
           "Noninfiltrating Intraductal Carcinomas",
-          "Carcinoma, Intraductal",
           "Carcinomas, Intraductal",
           "Intraductal Carcinoma",
           "Intraductal Carcinomas",
-          "Ductal Carcinoma In Situ",
-          "DCIS",
+          "Ductal Carcinoma In Situ DCIS",
+          "Carcinomas, Noninfiltrating Intraductal",
           "In Situ Ductal Carcinoma",
           "Non-Invasive Ductal Carcinoma",
-          "Intraductal Carcinoma In Situ"
+          "Intraductal Carcinoma In Situ",
+          "Carcinoma, Intraductal"
         ]
       },
       "Benign": {
@@ -194,18 +193,18 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
-      "necrosis": {
-        "necrosis": [
-          "necrosis",
+      "Necrosis": {
+        "Necrosis": [
+          "Necrosis",
           "Tissue necrosis",
           "Necrotic tissue",
           "Necrotic change",
@@ -229,7 +228,7 @@
         "label": "A",
         "text": "Invasive ductal carcinoma IDC",
         "classnames": [
-          "Infiltrating duct carcinoma, NOS"
+          "IDC"
         ],
         "folders": [
           "IDC"
@@ -239,7 +238,7 @@
         "label": "B",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -259,7 +258,7 @@
         "label": "D",
         "text": "Calcification",
         "classnames": [
-          "calcification"
+          "Calcification"
         ],
         "folders": [
           "Calcification"
@@ -268,8 +267,27 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "IDC": {
+        "IDC": [
+          "Infiltrating duct carcinoma, NOS",
+          "Invasive ductal carcinoma",
+          "Carcinoma, Infiltrating Duct",
+          "Carcinomas, Infiltrating Duct",
+          "Carcinoma, Invasive Ductal, Breast",
+          "Invasive Ductal Carcinoma, Breast",
+          "Carcinoma, Mammary Ductal",
+          "Carcinomas, Mammary Ductal",
+          "Mammary Ductal Carcinomas",
+          "Mammary Ductal Carcinoma",
+          "IDC",
+          "Infiltrating Ductal Carcinoma",
+          "Invasive Ductal Carcinoma, Not Otherwise Specified",
+          "Infiltrating duct carcinoma NOS",
+          "IDC-NOS"
+        ]
+      },
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
@@ -288,25 +306,6 @@
           "Intraductal Carcinoma In Situ"
         ]
       },
-      "Infiltrating duct carcinoma, NOS": {
-        "Infiltrating duct carcinoma, NOS": [
-          "Infiltrating duct carcinoma, NOS",
-          "Invasive ductal carcinoma",
-          "Carcinoma, Infiltrating Duct",
-          "Carcinomas, Infiltrating Duct",
-          "Carcinoma, Invasive Ductal, Breast",
-          "Invasive Ductal Carcinoma, Breast",
-          "Carcinoma, Mammary Ductal",
-          "Carcinomas, Mammary Ductal",
-          "Mammary Ductal Carcinomas",
-          "Mammary Ductal Carcinoma",
-          "IDC",
-          "Infiltrating Ductal Carcinoma",
-          "Invasive Ductal Carcinoma, Not Otherwise Specified",
-          "infiltrating duct carcinoma NOS",
-          "IDC-NOS"
-        ]
-      },
       "Benign": {
         "Benign": [
           "Benign tissue",
@@ -318,25 +317,21 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
       "Calcification": {
-        "calcification": [
-          "calcification",
+        "Calcification": [
+          "Calcification",
           "Calcinoses",
           "Pathologic Calcification",
           "Calcification, Pathologic",
-          "Calcinosis, Tumoral",
-          "Calcinoses, Tumoral",
-          "Tumoral Calcinoses",
-          "Tumoral Calcinosis",
           "Microcalcification",
           "Microcalcifications",
           "Microcalcinosis",
@@ -356,7 +351,7 @@
         "label": "A",
         "text": "Invasive lobular carcinoma ILC",
         "classnames": [
-          "lobular carcinoma, NOS"
+          "ILC"
         ],
         "folders": [
           "ILC"
@@ -366,7 +361,7 @@
         "label": "B",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -386,7 +381,7 @@
         "label": "D",
         "text": "Necrosis",
         "classnames": [
-          "necrosis"
+          "Necrosis"
         ],
         "folders": [
           "Necrosis"
@@ -395,56 +390,21 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "lobular carcinoma, NOS": {
-        "lobular carcinoma, NOS": [
-          "lobular carcinoma, NOS",
-          "lobular carcinoma, NOS",
-          "invasive lobular carcinoma of breast",
-          "lobular carcinomas",
+      "ILC": {
+        "ILC": [
+          "Lobular carcinoma, NOS",
+          "Invasive lobular carcinoma of breast",
+          "Lobular carcinomas",
           "Carcinomas, Lobular",
           "Lobular Carcinoma",
-          "Lobular Carcinomas",
-          "breast invasive lobular carcinoma",
+          "Breast invasive lobular carcinoma",
           "Lobular Breast Carcinoma",
-          "invasive lobular carcinoma",
+          "Invasive lobular carcinoma",
           "ILC"
         ]
       },
-      "Benign": {
-        "Benign": [
-          "Benign tissue",
-          "Non-malignant tissue",
-          "Normal breast tissue",
-          "Normal Mammary Gland Tissue",
-          "Normal Mammary Gland",
-          "Benign Neoplasm, Breast",
-          "Benign Tumor of Breast",
-          "Benign Mammary Tumor",
-          "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
-          "Unremarkable tissue",
-          "Histologically unremarkable",
-          "Within normal limits (WNL)",
-          "Normal histology",
-          "benign breast tissue"
-        ]
-      },
-      "necrosis": {
-        "necrosis": [
-          "necrosis",
-          "Tissue necrosis",
-          "Necrotic tissue",
-          "Necrotic change",
-          "Necrotic lesion",
-          "Necrotic area",
-          "Necrotic process",
-          "Tissue death",
-          "Dead tissue"
-        ]
-      },
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
@@ -461,6 +421,39 @@
           "In Situ Ductal Carcinoma",
           "Non-Invasive Ductal Carcinoma",
           "Intraductal Carcinoma In Situ"
+        ]
+      },
+      "Benign": {
+        "Benign": [
+          "Benign tissue",
+          "Non-malignant tissue",
+          "Normal breast tissue",
+          "Normal Mammary Gland Tissue",
+          "Normal Mammary Gland",
+          "Benign Neoplasm, Breast",
+          "Benign Tumor of Breast",
+          "Benign Mammary Tumor",
+          "Benign Mammary Neoplasm",
+          "Normal tissue",
+          "Non-neoplastic tissue",
+          "Unremarkable tissue",
+          "Histologically unremarkable",
+          "Within normal limits (WNL)",
+          "Normal histology",
+          "Benign breast tissue"
+        ]
+      },
+      "Necrosis": {
+        "Necrosis": [
+          "Necrosis",
+          "Tissue necrosis",
+          "Necrotic tissue",
+          "Necrotic change",
+          "Necrotic lesion",
+          "Necrotic area",
+          "Necrotic process",
+          "Tissue death",
+          "Dead tissue"
         ]
       }
     }
@@ -476,7 +469,7 @@
         "label": "A",
         "text": "Mucinous Carcinoma MC",
         "classnames": [
-          "mucinous adenocarcinoma"
+          "MC"
         ],
         "folders": [
           "MC"
@@ -486,7 +479,7 @@
         "label": "B",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -506,7 +499,7 @@
         "label": "D",
         "text": "Calcification",
         "classnames": [
-          "calcification"
+          "Calcification"
         ],
         "folders": [
           "Calcification"
@@ -515,57 +508,21 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "mucinous adenocarcinoma": {
-        "mucinous adenocarcinoma": [
-          "mucinous adenocarcinoma",
-          "mucinous carcinoma",
+      "MC": {
+        "MC": [
+          "Mucinous adenocarcinoma",
+          "Mucinous carcinoma",
           "Mucinous Breast Carcinoma",
           "Mucinous Breast cancer",
-          "breast invasive Mucinous Carcinoma",
+          "Breast invasive Mucinous Carcinoma",
           "Invasive Mucinous Carcinoma of the Breast",
           "Mucinous Carcinoma of the Breast",
           "Breast mucinous Carcinoma",
           "MC"
         ]
       },
-      "Benign": {
-        "Benign": [
-          "Benign tissue",
-          "Non-malignant tissue",
-          "Normal breast tissue",
-          "Normal Mammary Gland Tissue",
-          "Normal Mammary Gland",
-          "Benign Neoplasm, Breast",
-          "Benign Tumor of Breast",
-          "Benign Mammary Tumor",
-          "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
-          "Unremarkable tissue",
-          "Histologically unremarkable",
-          "Within normal limits (WNL)",
-          "Normal histology",
-          "benign breast tissue"
-        ]
-      },
-      "Calcification": {
-        "calcification": [
-          "calcification",
-          "Calcinoses",
-          "Pathologic Calcification",
-          "Calcification, Pathologic",
-          "Calcinosis, Tumoral",
-          "Calcinoses, Tumoral",
-          "Tumoral Calcinoses",
-          "Tumoral Calcinosis",
-          "Microcalcification",
-          "Microcalcifications",
-          "Microcalcinosis",
-          "Microcalcinoses"
-        ]
-      },
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
@@ -582,6 +539,38 @@
           "In Situ Ductal Carcinoma",
           "Non-Invasive Ductal Carcinoma",
           "Intraductal Carcinoma In Situ"
+        ]
+      },
+      "Benign": {
+        "Benign": [
+          "Benign tissue",
+          "Non-malignant tissue",
+          "Normal breast tissue",
+          "Normal Mammary Gland Tissue",
+          "Normal Mammary Gland",
+          "Benign Neoplasm, Breast",
+          "Benign Tumor of Breast",
+          "Benign Mammary Tumor",
+          "Benign Mammary Neoplasm",
+          "Normal tissue",
+          "Non-neoplastic tissue",
+          "Unremarkable tissue",
+          "Histologically unremarkable",
+          "Within normal limits (WNL)",
+          "Normal histology",
+          "Benign breast tissue"
+        ]
+      },
+      "Calcification": {
+        "Calcification": [
+          "Calcification",
+          "Calcinoses",
+          "Pathologic Calcification",
+          "Calcification, Pathologic",
+          "Microcalcification",
+          "Microcalcifications",
+          "Microcalcinosis",
+          "Microcalcinoses"
         ]
       }
     }
@@ -597,7 +586,7 @@
         "label": "A",
         "text": "Invasive cribriform carcinoma ICC",
         "classnames": [
-          "cribriform carcinoma, NOS"
+          "ICC"
         ],
         "folders": [
           "ICC"
@@ -607,7 +596,7 @@
         "label": "B",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -627,7 +616,7 @@
         "label": "D",
         "text": "Calcification",
         "classnames": [
-          "calcification"
+          "Calcification"
         ],
         "folders": [
           "Calcification"
@@ -636,55 +625,19 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "cribriform carcinoma, NOS": {
-        "cribriform carcinoma, NOS": [
-          "cribriform carcinoma, NOS",
-          "cribriform carcinoma",
+      "ICC": {
+        "ICC": [
+          "Cribriform carcinoma, NOS",
+          "Cribriform carcinoma",
           "Invasive cribriform carcinoma (ICC)",
           "ICC",
-          "breast Invasive cribriform carcinoma",
+          "Breast Invasive cribriform carcinoma",
           "Invasive cribriform carcinoma of the breast",
           "Cribriform Carcinomas"
         ]
       },
-      "Benign": {
-        "Benign": [
-          "Benign tissue",
-          "Non-malignant tissue",
-          "Normal breast tissue",
-          "Normal Mammary Gland Tissue",
-          "Normal Mammary Gland",
-          "Benign Neoplasm, Breast",
-          "Benign Tumor of Breast",
-          "Benign Mammary Tumor",
-          "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
-          "Unremarkable tissue",
-          "Histologically unremarkable",
-          "Within normal limits (WNL)",
-          "Normal histology",
-          "benign breast tissue"
-        ]
-      },
-      "Calcification": {
-        "calcification": [
-          "calcification",
-          "Calcinoses",
-          "Pathologic Calcification",
-          "Calcification, Pathologic",
-          "Calcinosis, Tumoral",
-          "Calcinoses, Tumoral",
-          "Tumoral Calcinoses",
-          "Tumoral Calcinosis",
-          "Microcalcification",
-          "Microcalcifications",
-          "Microcalcinosis",
-          "Microcalcinoses"
-        ]
-      },
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
@@ -702,6 +655,38 @@
           "Non-Invasive Ductal Carcinoma",
           "Intraductal Carcinoma In Situ"
         ]
+      },
+      "Benign": {
+        "Benign": [
+          "Benign tissue",
+          "Non-malignant tissue",
+          "Normal breast tissue",
+          "Normal Mammary Gland Tissue",
+          "Normal Mammary Gland",
+          "Benign Neoplasm, Breast",
+          "Benign Tumor of Breast",
+          "Benign Mammary Tumor",
+          "Benign Mammary Neoplasm",
+          "Normal tissue",
+          "Non-neoplastic tissue",
+          "Unremarkable tissue",
+          "Histologically unremarkable",
+          "Within normal limits (WNL)",
+          "Normal histology",
+          "Benign breast tissue"
+        ]
+      },
+      "Calcification": {
+        "Calcification": [
+          "Calcification",
+          "Calcinoses",
+          "Pathologic Calcification",
+          "Calcification, Pathologic",
+          "Microcalcification",
+          "Microcalcifications",
+          "Microcalcinosis",
+          "Microcalcinoses"
+        ]
       }
     }
   },
@@ -716,7 +701,7 @@
         "label": "A",
         "text": "Invasive micropapillary carcinoma IMPC",
         "classnames": [
-          "Invasive micropapillary carcinoma of breast"
+          "IMPC"
         ],
         "folders": [
           "IMPC"
@@ -726,7 +711,7 @@
         "label": "B",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -746,7 +731,7 @@
         "label": "D",
         "text": "Necrosis",
         "classnames": [
-          "necrosis"
+          "Necrosis"
         ],
         "folders": [
           "Necrosis"
@@ -755,49 +740,16 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "Invasive micropapillary carcinoma of breast": {
-        "Invasive micropapillary carcinoma of breast": [
+      "IMPC": {
+        "IMPC": [
           "Invasive micropapillary carcinoma of breast",
           "Invasive micropapillary carcinoma",
-          "invasive micropapillary tumours ",
+          "Invasive micropapillary tumours",
           "IMPC"
         ]
       },
-      "Benign": {
-        "Benign": [
-          "Benign tissue",
-          "Non-malignant tissue",
-          "Normal breast tissue",
-          "Normal Mammary Gland Tissue",
-          "Normal Mammary Gland",
-          "Benign Neoplasm, Breast",
-          "Benign Tumor of Breast",
-          "Benign Mammary Tumor",
-          "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
-          "Unremarkable tissue",
-          "Histologically unremarkable",
-          "Within normal limits (WNL)",
-          "Normal histology",
-          "benign breast tissue"
-        ]
-      },
-      "necrosis": {
-        "necrosis": [
-          "necrosis",
-          "Tissue necrosis",
-          "Necrotic tissue",
-          "Necrotic change",
-          "Necrotic lesion",
-          "Necrotic area",
-          "Necrotic process",
-          "Tissue death",
-          "Dead tissue"
-        ]
-      },
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
@@ -814,6 +766,39 @@
           "In Situ Ductal Carcinoma",
           "Non-Invasive Ductal Carcinoma",
           "Intraductal Carcinoma In Situ"
+        ]
+      },
+      "Benign": {
+        "Benign": [
+          "Benign tissue",
+          "Non-malignant tissue",
+          "Normal breast tissue",
+          "Normal Mammary Gland Tissue",
+          "Normal Mammary Gland",
+          "Benign Neoplasm, Breast",
+          "Benign Tumor of Breast",
+          "Benign Mammary Tumor",
+          "Benign Mammary Neoplasm",
+          "Normal tissue",
+          "Non-neoplastic tissue",
+          "Unremarkable tissue",
+          "Histologically unremarkable",
+          "Within normal limits (WNL)",
+          "Normal histology",
+          "Benign breast tissue"
+        ]
+      },
+      "Necrosis": {
+        "Necrosis": [
+          "Necrosis",
+          "Tissue necrosis",
+          "Necrotic tissue",
+          "Necrotic change",
+          "Necrotic lesion",
+          "Necrotic area",
+          "Necrotic process",
+          "Tissue death",
+          "Dead tissue"
         ]
       }
     }
@@ -839,7 +824,7 @@
         "label": "B",
         "text": "Invasive lobular carcinoma ILC",
         "classnames": [
-          "lobular carcinoma, NOS"
+          "ILC"
         ],
         "folders": [
           "ILC"
@@ -859,7 +844,7 @@
         "label": "D",
         "text": "Adenoid cystic carcinoma AdCC",
         "classnames": [
-          "ADCC"
+          "AdCC"
         ],
         "folders": [
           "ADCC"
@@ -879,45 +864,43 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
-      "lobular carcinoma, NOS": {
-        "lobular carcinoma, NOS": [
-          "lobular carcinoma, NOS",
-          "lobular carcinoma, NOS",
-          "invasive lobular carcinoma of breast",
-          "lobular carcinomas",
+      "ILC": {
+        "ILC": [
+          "Lobular carcinoma, NOS",
+          "Invasive lobular carcinoma of breast",
+          "Lobular carcinomas",
           "Carcinomas, Lobular",
           "Lobular Carcinoma",
-          "Lobular Carcinomas",
-          "breast invasive lobular carcinoma",
+          "Breast invasive lobular carcinoma",
           "Lobular Breast Carcinoma",
-          "invasive lobular carcinoma",
+          "Invasive lobular carcinoma",
           "ILC"
         ]
       },
       "MBC": {
         "MBC": [
           "Metaplastic carcinoma",
-          "metaplastic carcinoma, NOS",
-          "metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
-          "metaplastic carcinomas",
-          "metaplastic breast carcinoma",
+          "Metaplastic carcinoma, NOS",
+          "Metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
+          "Metaplastic carcinomas",
+          "Metaplastic breast carcinoma",
           "Metaplastic Carcinoma of the Breast",
           "Metaplastic Mammary Carcinoma",
           "MBC",
           "Metaplastic BC"
         ]
       },
-      "ADCC": {
-        "ADCC": [
+      "AdCC": {
+        "AdCC": [
           "Adenoid cystic carcinoma",
           "Adenoid cystic carcinoma of breast",
           "Classic adenoid cystic carcinoma",
@@ -931,10 +914,8 @@
           "Adenocystic Carcinomas",
           "Carcinoma, Adenocystic",
           "Carcinomas, Adenocystic",
-          "Adenocystic Carcinoma",
           "AdCC",
-          "ACC",
-          "Salivary Gland-Type Carcinoma of the Breast"
+          "ACC"
         ]
       }
     }
@@ -950,7 +931,7 @@
         "label": "A",
         "text": "Invasive cribriform carcinoma ICC",
         "classnames": [
-          "cribriform carcinoma, NOS"
+          "ICC"
         ],
         "folders": [
           "ICC"
@@ -989,13 +970,13 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "cribriform carcinoma, NOS": {
-        "cribriform carcinoma, NOS": [
-          "cribriform carcinoma, NOS",
-          "cribriform carcinoma",
+      "ICC": {
+        "ICC": [
+          "Cribriform carcinoma, NOS",
+          "Cribriform carcinoma",
           "Invasive cribriform carcinoma (ICC)",
           "ICC",
-          "breast Invasive cribriform carcinoma",
+          "Breast Invasive cribriform carcinoma",
           "Invasive cribriform carcinoma of the breast",
           "Cribriform Carcinomas"
         ]
@@ -1003,10 +984,10 @@
       "MBC": {
         "MBC": [
           "Metaplastic carcinoma",
-          "metaplastic carcinoma, NOS",
-          "metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
-          "metaplastic carcinomas",
-          "metaplastic breast carcinoma",
+          "Metaplastic carcinoma, NOS",
+          "Metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
+          "Metaplastic carcinomas",
+          "Metaplastic breast carcinoma",
           "Metaplastic Carcinoma of the Breast",
           "Metaplastic Mammary Carcinoma",
           "MBC",
@@ -1024,18 +1005,18 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
       "IPC": {
         "IPC": [
-          "Invasive papillary carcinomas ",
+          "Invasive papillary carcinomas",
           "Invasive papillary carcinoma",
           "Invasive papillary carcinoma of the breast",
           "Invasive Breast Carcinomas, Papillary",
@@ -1060,7 +1041,7 @@
         "label": "A",
         "text": "Adenoid cystic carcinoma AdCC",
         "classnames": [
-          "ADCC"
+          "AdCC"
         ],
         "folders": [
           "ADCC"
@@ -1099,8 +1080,8 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "ADCC": {
-        "ADCC": [
+      "AdCC": {
+        "AdCC": [
           "Adenoid cystic carcinoma",
           "Adenoid cystic carcinoma of breast",
           "Classic adenoid cystic carcinoma",
@@ -1114,19 +1095,17 @@
           "Adenocystic Carcinomas",
           "Carcinoma, Adenocystic",
           "Carcinomas, Adenocystic",
-          "Adenocystic Carcinoma",
           "AdCC",
-          "ACC",
-          "Salivary Gland-Type Carcinoma of the Breast"
+          "ACC"
         ]
       },
       "MBC": {
         "MBC": [
           "Metaplastic carcinoma",
-          "metaplastic carcinoma, NOS",
-          "metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
-          "metaplastic carcinomas",
-          "metaplastic breast carcinoma",
+          "Metaplastic carcinoma, NOS",
+          "Metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
+          "Metaplastic carcinomas",
+          "Metaplastic breast carcinoma",
           "Metaplastic Carcinoma of the Breast",
           "Metaplastic Mammary Carcinoma",
           "MBC",
@@ -1135,7 +1114,7 @@
       },
       "IPC": {
         "IPC": [
-          "Invasive papillary carcinomas ",
+          "Invasive papillary carcinomas",
           "Invasive papillary carcinoma",
           "Invasive papillary carcinoma of the breast",
           "Invasive Breast Carcinomas, Papillary",
@@ -1158,13 +1137,13 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       }
     }
@@ -1222,10 +1201,10 @@
       "MBC": {
         "MBC": [
           "Metaplastic carcinoma",
-          "metaplastic carcinoma, NOS",
-          "metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
-          "metaplastic carcinomas",
-          "metaplastic breast carcinoma",
+          "Metaplastic carcinoma, NOS",
+          "Metaplastic carcinoma of breast and metaplastic carcinoma, NOS",
+          "Metaplastic carcinomas",
+          "Metaplastic breast carcinoma",
           "Metaplastic Carcinoma of the Breast",
           "Metaplastic Mammary Carcinoma",
           "MBC",
@@ -1234,20 +1213,16 @@
       },
       "NETB": {
         "NETB": [
-          "Neuroendocrine neoplasms ",
-          "Neuroendocrine tumour ",
-          "Neuroendocrine neoplasms (NENs)",
+          "NETB",
+          "Neuroendocrine tumour",
           "Neuroendocrine tumor, NOS",
-          "Neuroendocrine neoplasms of the breast",
-          "neuroendocrine tumors of the breast",
-          "Primary Mammary Neuroendocrine Neoplasm",
-          "Breast Neuroendocrine Tumor",
-          "NEBT"
+          "Neuroendocrine tumors of the breast",
+          "Breast Neuroendocrine Tumor"
         ]
       },
       "EPC": {
         "EPC": [
-          "Encapsulated papillary carcinoma  ",
+          "Encapsulated papillary carcinoma",
           "Encapsulated Papillary Carcinoma of the Breast",
           "Encapsulated Mammary Papillary Carcinoma",
           "EPC"
@@ -1264,13 +1239,13 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       }
     }
@@ -1336,18 +1311,18 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
       "IPC": {
         "IPC": [
-          "Invasive papillary carcinomas ",
+          "Invasive papillary carcinomas",
           "Invasive papillary carcinoma",
           "Invasive papillary carcinoma of the breast",
           "Invasive Breast Carcinomas, Papillary",
@@ -1361,24 +1336,19 @@
       },
       "NETB": {
         "NETB": [
-          "Neuroendocrine neoplasms ",
-          "Neuroendocrine tumour ",
-          "Neuroendocrine neoplasms (NENs)",
+          "NETB",
+          "Neuroendocrine tumour",
           "Neuroendocrine tumor, NOS",
-          "Neuroendocrine neoplasms of the breast",
-          "neuroendocrine tumors of the breast",
-          "Primary Mammary Neuroendocrine Neoplasm",
-          "Breast Neuroendocrine Tumor",
-          "NEBT"
+          "Neuroendocrine tumors of the breast",
+          "Breast Neuroendocrine Tumor"
         ]
       },
       "AC": {
         "AC": [
-          "Apocrine adenoma",
+          "AC",
           "Apocrine Carcinoma of the Breast",
           "Apocrine Adenocarcinoma",
-          "Apocrine Carcinoma, Mammary Type",
-          "AC"
+          "Apocrine Carcinoma, Mammary Type"
         ]
       }
     }
@@ -1435,11 +1405,10 @@
     "prompt": {
       "AC": {
         "AC": [
-          "Apocrine adenoma",
+          "AC",
           "Apocrine Carcinoma of the Breast",
           "Apocrine Adenocarcinoma",
-          "Apocrine Carcinoma, Mammary Type",
-          "AC"
+          "Apocrine Carcinoma, Mammary Type"
         ]
       },
       "Benign": {
@@ -1453,31 +1422,27 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
       "NETB": {
         "NETB": [
-          "Neuroendocrine neoplasms ",
-          "Neuroendocrine tumour ",
-          "Neuroendocrine neoplasms (NENs)",
+          "NETB",
+          "Neuroendocrine tumour",
           "Neuroendocrine tumor, NOS",
-          "Neuroendocrine neoplasms of the breast",
-          "neuroendocrine tumors of the breast",
-          "Primary Mammary Neuroendocrine Neoplasm",
-          "Breast Neuroendocrine Tumor",
-          "NEBT"
+          "Neuroendocrine tumors of the breast",
+          "Breast Neuroendocrine Tumor"
         ]
       },
       "EPC": {
         "EPC": [
-          "Encapsulated papillary carcinoma  ",
+          "Encapsulated papillary carcinoma",
           "Encapsulated Papillary Carcinoma of the Breast",
           "Encapsulated Mammary Papillary Carcinoma",
           "EPC"
@@ -1526,7 +1491,7 @@
         "label": "D",
         "text": "Ductal carcinoma in situ DCIS",
         "classnames": [
-          "Ductal carcinoma, noninfiltrating, NOS"
+          "DCIS"
         ],
         "folders": [
           "DCIS"
@@ -1546,18 +1511,18 @@
           "Benign Tumor of Breast",
           "Benign Mammary Tumor",
           "Benign Mammary Neoplasm",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue"
+          "Benign breast tissue"
         ]
       },
       "IPC": {
         "IPC": [
-          "Invasive papillary carcinomas ",
+          "Invasive papillary carcinomas",
           "Invasive papillary carcinoma",
           "Invasive papillary carcinoma of the breast",
           "Invasive Breast Carcinomas, Papillary",
@@ -1572,7 +1537,7 @@
       "TC": {
         "TC": [
           "Tubular carcinoma",
-          "invasive tubular carcinoma ",
+          "Invasive tubular carcinoma",
           "Tubular carcinoma breast",
           "Tubular carcinoma of breast",
           "Carcinoma, Tubular",
@@ -1585,8 +1550,8 @@
           "Tubule-Forming Carcinoma"
         ]
       },
-      "Ductal carcinoma, noninfiltrating, NOS": {
-        "Ductal carcinoma, noninfiltrating, NOS": [
+      "DCIS": {
+        "DCIS": [
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
           "Carcinoma, Noninfiltrating Intraductal",
@@ -1609,7 +1574,7 @@
   },
   {
     "id": 15,
-    "question": "Does this image contain invasive breast?",
+    "question": "Does this image contain invasive breast cancer?",
     "tags": [
       "Tumor Grade"
     ],
@@ -1618,7 +1583,7 @@
         "label": "A",
         "text": "Yes",
         "classnames": [
-          "Invasive Breast"
+          "Invasive breast"
         ],
         "folders": [
           "IDC",
@@ -1644,8 +1609,8 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "Invasive Breast": {
-        "Invasive Breast": [
+      "Invasive breast": {
+        "Invasive breast": [
           "Invasive Breast",
           "Invasive Breast Cancer",
           "Invasive Carcinoma of the Breast",
@@ -1676,7 +1641,7 @@
         "label": "A",
         "text": "Yes",
         "classnames": [
-          "malignant tubule"
+          "Malignant tubule"
         ],
         "folders": [
           "Tubulescore1",
@@ -1688,7 +1653,7 @@
         "label": "B",
         "text": "No",
         "classnames": [
-          "benign tubule"
+          "Benign tubule"
         ],
         "folders": [
           "BenignTubule"
@@ -1697,22 +1662,22 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "malignant tubule": {
-        "malignant tubule": [
-          "malignant tubule",
-          "malignant Glandular(Acinar)/Tubular",
-          "malignant Gland/Tubule formation",
-          "malignant Glandular/Tubule formation",
-          "malignant tubule/acinus/gland formation"
+      "Malignant tubule": {
+        "Malignant tubule": [
+          "Malignant tubule",
+          "Malignant Glandular (Acinar)/Tubular",
+          "Malignant Gland/Tubule formation",
+          "Malignant Glandular/Tubule formation",
+          "Malignant tubule/acinus/gland formation"
         ]
       },
-      "benign tubule": {
-        "benign tubule": [
-          "benign tubule",
-          "benign Glandular(Acinar)/Tubular",
-          "benign Gland/Tubule formation",
-          "benign Glandular/Tubule formation",
-          "benign tubule/acinus/gland formation"
+      "Benign tubule": {
+        "Benign tubule": [
+          "Benign tubule",
+          "Benign Glandular (Acinar)/Tubular",
+          "Benign Gland/Tubule formation",
+          "Benign Glandular/Tubule formation",
+          "Benign tubule/acinus/gland formation"
         ]
       }
     }
@@ -1728,7 +1693,7 @@
         "label": "A",
         "text": "Score 1, small regular uniform cells",
         "classnames": [
-          "nuclear pleomorphism score 1"
+          "Nuclear pleomorphism score 1"
         ],
         "folders": [
           "Nuclearpleomorphismscore1"
@@ -1738,7 +1703,7 @@
         "label": "B",
         "text": "Score 2, moderate increase in size and variability",
         "classnames": [
-          "nuclear pleomorphism score 2"
+          "Nuclear pleomorphism score 2"
         ],
         "folders": [
           "Nuclearpleomorphismscore2"
@@ -1748,7 +1713,7 @@
         "label": "C",
         "text": "Score 3, marked variation",
         "classnames": [
-          "nuclear pleomorphism score 3"
+          "Nuclear pleomorphism score 3"
         ],
         "folders": [
           "Nuclearpleomorphismscore3"
@@ -1757,41 +1722,41 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "nuclear pleomorphism score 1": {
-        "nuclear pleomorphism score 1": [
-          "nuclear pleomorphism score 1",
-          "nuclear atypia/pleomorphism score 1",
+      "Nuclear pleomorphism score 1": {
+        "Nuclear pleomorphism score 1": [
+          "Nuclear pleomorphism score 1",
+          "Nuclear atypia/pleomorphism score 1",
           "Low Nuclear Pleomorphism",
-          "well-differentiated Nuclear Pleomorphism",
-          "low-grade Nuclear Pleomorphism",
+          "Minimal Nuclear Pleomorphism",
+          "Low-grade Nuclear Pleomorphism",
           "Small, regular uniform cells",
-          "small uniform nuclear size"
+          "Small uniform nuclear size"
         ]
       },
-      "nuclear pleomorphism score 2": {
-        "nuclear pleomorphism score 2": [
-          "nuclear pleomorphism score 2",
-          "nuclear atypia/pleomorphism score 2",
-          "mild to moderate nuclear pleomorphism",
-          "mild to moderate nuclear atypia",
+      "Nuclear pleomorphism score 2": {
+        "Nuclear pleomorphism score 2": [
+          "Nuclear pleomorphism score 2",
+          "Nuclear atypia/pleomorphism score 2",
+          "Mild to moderate nuclear pleomorphism",
+          "Mild to moderate nuclear atypia",
           "Moderate increase in size and variability"
         ]
       },
-      "nuclear pleomorphism score 3": {
-        "nuclear pleomorphism score 3": [
-          "nuclear pleomorphism score 3",
-          "nuclear atypia/pleomorphism score 3",
+      "Nuclear pleomorphism score 3": {
+        "Nuclear pleomorphism score 3": [
+          "Nuclear pleomorphism score 3",
+          "Nuclear atypia/pleomorphism score 3",
           "Marked variation",
-          "severe nuclear pleomorphism",
-          "high nuclear pleomorphism",
-          "marked nuclear pleomorphism",
-          "pronounced nuclear pleomorphism",
-          "high-grade nuclear pleomorphism",
-          "severe nuclear atypia",
-          "marked nuclear atypia",
-          "irregular, markedly enlarged nuclei",
-          "large, highly irregular nuclei",
-          "highly irregular nuclear morphology"
+          "Severe nuclear pleomorphism",
+          "High nuclear pleomorphism",
+          "Marked nuclear pleomorphism",
+          "Pronounced nuclear pleomorphism",
+          "High-grade nuclear pleomorphism",
+          "Severe nuclear atypia",
+          "Marked nuclear atypia",
+          "Irregular, markedly enlarged nuclei",
+          "Large, highly irregular nuclei",
+          "Highly irregular nuclear morphology"
         ]
       }
     }
@@ -1817,7 +1782,7 @@
         "label": "B",
         "text": "No",
         "classnames": [
-          "Mitosis Absent"
+          "Mitosis absent"
         ],
         "folders": [
           "Mitosisabsent"
@@ -1829,8 +1794,8 @@
       "Mitosis": {
         "Mitosis": [
           "Mitosis",
-          "mitotic",
-          "mitotic figures",
+          "Mitotic",
+          "Mitotic figures",
           "Mitotic Activity",
           "Mitoses",
           "M Phase, Mitotic",
@@ -1841,10 +1806,10 @@
           "Phases, Mitotic M"
         ]
       },
-      "Mitosis Absent": {
-        "Mitosis Absent": [
+      "Mitosis absent": {
+        "Mitosis absent": [
           "Mitosis Absent",
-          "mitotic absent",
+          "Mitotic absent",
           "No Mitoses Observed",
           "Mitoses Not Detected",
           "Absence of Mitotic Figures",
@@ -1881,7 +1846,7 @@
         "label": "B",
         "text": "Benign tissue",
         "classnames": [
-          "Benign"
+          "Benign tissue"
         ],
         "folders": [
           "Benign"
@@ -1901,7 +1866,7 @@
         "label": "D",
         "text": "Necrosis",
         "classnames": [
-          "necrosis"
+          "Necrosis"
         ],
         "folders": [
           "Necrosis"
@@ -1923,18 +1888,18 @@
           "Lymphatic vessel invasion"
         ]
       },
-      "Benign": {
-        "Benign": [
+      "Benign tissue": {
+        "Benign tissue": [
           "Benign tissue",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue",
+          "Benign breast tissue",
           "Normal Mammary Gland Tissue",
           "Normal Mammary Gland",
           "Benign Neoplasm, Breast",
@@ -1947,7 +1912,7 @@
         "Perineural invasion": [
           "Perineural invasion",
           "PNI",
-          "Perineural invasion",
+          "Perineural extension",
           "Neural invasion",
           "Perineural involvement",
           "Perineural infiltration",
@@ -1955,13 +1920,12 @@
           "Neural permeation",
           "Perineural spread",
           "Perineural permeation",
-          "Nerve infiltration",
-          "Perineural extension"
+          "Nerve infiltration"
         ]
       },
-      "necrosis": {
-        "necrosis": [
-          "necrosis",
+      "Necrosis": {
+        "Necrosis": [
+          "Necrosis",
           "Tissue necrosis",
           "Necrotic tissue",
           "Necrotic change",
@@ -1985,7 +1949,7 @@
         "label": "A",
         "text": "Calcification",
         "classnames": [
-          "calcification"
+          "Calcification"
         ],
         "folders": [
           "Calcification"
@@ -2005,7 +1969,7 @@
         "label": "C",
         "text": "Benign tissue",
         "classnames": [
-          "Benign"
+          "Benign tissue"
         ],
         "folders": [
           "Benign"
@@ -2025,15 +1989,11 @@
     "correct_type": "max",
     "prompt": {
       "Calcification": {
-        "calcification": [
-          "calcification",
+        "Calcification": [
+          "Calcification",
           "Calcinoses",
           "Pathologic Calcification",
           "Calcification, Pathologic",
-          "Calcinosis, Tumoral",
-          "Calcinoses, Tumoral",
-          "Tumoral Calcinoses",
-          "Tumoral Calcinosis",
           "Microcalcification",
           "Microcalcifications",
           "Microcalcinosis",
@@ -2044,7 +2004,7 @@
         "Perineural invasion": [
           "Perineural invasion",
           "PNI",
-          "Perineural invasion",
+          "Perineural extension",
           "Neural invasion",
           "Perineural involvement",
           "Perineural infiltration",
@@ -2052,22 +2012,21 @@
           "Neural permeation",
           "Perineural spread",
           "Perineural permeation",
-          "Nerve infiltration",
-          "Perineural extension"
+          "Nerve infiltration"
         ]
       },
-      "Benign": {
-        "Benign": [
+      "Benign tissue": {
+        "Benign tissue": [
           "Benign tissue",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue",
+          "Benign breast tissue",
           "Normal Mammary Gland Tissue",
           "Normal Mammary Gland",
           "Benign Neoplasm, Breast",
@@ -2079,10 +2038,10 @@
       "Lymphovascular invasion": {
         "Lymphovascular invasion": [
           "Lymphovascular invasion",
-          "lymph vascular invasion",
+          "Lymph vascular invasion",
           "Angiolymphatic invasion",
           "LVI",
-          "lymph vascular space invasion",
+          "Lymph vascular space invasion",
           "LVSI",
           "Vascular invasion",
           "Lymphatic invasion",
@@ -2112,7 +2071,7 @@
         "label": "B",
         "text": "Benign tissue",
         "classnames": [
-          "Benign"
+          "Benign tissue"
         ],
         "folders": [
           "Benign"
@@ -2122,7 +2081,7 @@
         "label": "C",
         "text": "Necrosis",
         "classnames": [
-          "necrosis"
+          "Necrosis"
         ],
         "folders": [
           "Necrosis"
@@ -2132,7 +2091,7 @@
         "label": "D",
         "text": "Calcification",
         "classnames": [
-          "calcification"
+          "Calcification"
         ],
         "folders": [
           "Calcification"
@@ -2145,7 +2104,7 @@
         "Perineural invasion": [
           "Perineural invasion",
           "PNI",
-          "Perineural invasion",
+          "Perineural extension",
           "Neural invasion",
           "Perineural involvement",
           "Perineural infiltration",
@@ -2153,22 +2112,21 @@
           "Neural permeation",
           "Perineural spread",
           "Perineural permeation",
-          "Nerve infiltration",
-          "Perineural extension"
+          "Nerve infiltration"
         ]
       },
-      "Benign": {
-        "Benign": [
+      "Benign tissue": {
+        "Benign tissue": [
           "Benign tissue",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue",
+          "Benign breast tissue",
           "Normal Mammary Gland Tissue",
           "Normal Mammary Gland",
           "Benign Neoplasm, Breast",
@@ -2177,9 +2135,9 @@
           "Benign Mammary Neoplasm"
         ]
       },
-      "necrosis": {
-        "necrosis": [
-          "necrosis",
+      "Necrosis": {
+        "Necrosis": [
+          "Necrosis",
           "Tissue necrosis",
           "Necrotic tissue",
           "Necrotic change",
@@ -2191,15 +2149,11 @@
         ]
       },
       "Calcification": {
-        "calcification": [
-          "calcification",
+        "Calcification": [
+          "Calcification",
           "Calcinoses",
           "Pathologic Calcification",
           "Calcification, Pathologic",
-          "Calcinosis, Tumoral",
-          "Calcinoses, Tumoral",
-          "Tumoral Calcinoses",
-          "Tumoral Calcinosis",
           "Microcalcification",
           "Microcalcifications",
           "Microcalcinosis",
@@ -2239,7 +2193,7 @@
         "label": "C",
         "text": "Necrosis",
         "classnames": [
-          "necrosis"
+          "Necrosis"
         ],
         "folders": [
           "Necrosis"
@@ -2249,7 +2203,7 @@
         "label": "D",
         "text": "Calcification",
         "classnames": [
-          "calcification"
+          "Calcification"
         ],
         "folders": [
           "Calcification"
@@ -2261,10 +2215,10 @@
       "Lymphovascular invasion": {
         "Lymphovascular invasion": [
           "Lymphovascular invasion",
-          "lymph vascular invasion",
+          "Lymph vascular invasion",
           "Angiolymphatic invasion",
           "LVI",
-          "lymph vascular space invasion",
+          "Lymph vascular space invasion",
           "LVSI",
           "Vascular invasion",
           "Lymphatic invasion",
@@ -2275,7 +2229,7 @@
         "Perineural invasion": [
           "Perineural invasion",
           "PNI",
-          "Perineural invasion",
+          "Perineural extension",
           "Neural invasion",
           "Perineural involvement",
           "Perineural infiltration",
@@ -2283,13 +2237,12 @@
           "Neural permeation",
           "Perineural spread",
           "Perineural permeation",
-          "Nerve infiltration",
-          "Perineural extension"
+          "Nerve infiltration"
         ]
       },
-      "necrosis": {
-        "necrosis": [
-          "necrosis",
+      "Necrosis": {
+        "Necrosis": [
+          "Necrosis",
           "Tissue necrosis",
           "Necrotic tissue",
           "Necrotic change",
@@ -2301,15 +2254,11 @@
         ]
       },
       "Calcification": {
-        "calcification": [
-          "calcification",
+        "Calcification": [
+          "Calcification",
           "Calcinoses",
           "Pathologic Calcification",
           "Calcification, Pathologic",
-          "Calcinosis, Tumoral",
-          "Calcinoses, Tumoral",
-          "Tumoral Calcinoses",
-          "Tumoral Calcinosis",
           "Microcalcification",
           "Microcalcifications",
           "Microcalcinosis",
@@ -2365,18 +2314,16 @@
       "Skin": {
         "Skin": [
           "Skin",
-          "skin tissue",
+          "Skin tissue",
           "Cutaneous tissue",
           "Integument"
         ]
       },
       "Nipple": {
         "Nipple": [
-          "nipple",
-          "nipple tissue",
+          "Nipple",
           "Nipple tissue",
-          "Mammary papilla tissue",
-          "Papillary tissue"
+          "Mammary papilla tissue"
         ]
       },
       "Skeletal muscle": {
@@ -2411,7 +2358,7 @@
         "label": "B",
         "text": "Invasive carcinoma directly invades into the dermis or epidermis without skin ulceration",
         "classnames": [
-          "invasive carcinoma invades into the dermis without skin ulceration"
+          "Invasive carcinoma invades into the dermis without skin ulceration"
         ],
         "folders": [
           "SkinWithoutUlceration"
@@ -2419,9 +2366,9 @@
       },
       {
         "label": "C",
-        "text": "Invasive carcinoma directly invades into the dermis or epidermis with skin ulceration(classified as pT4b)",
+        "text": "Invasive carcinoma directly invades into the dermis or epidermis with skin ulceration (classified as pT4b)",
         "classnames": [
-          "invasive carcinoma invades into the dermis with skin ulceration"
+          "Invasive carcinoma invades into the dermis with skin ulceration"
         ],
         "folders": [
           "T4b"
@@ -2445,9 +2392,9 @@
           "Skin present, not invaded by any neoplastic process"
         ]
       },
-      "invasive carcinoma invades into the dermis without skin ulceration": {
-        "invasive carcinoma invades into the dermis without skin ulceration": [
-          "invasive carcinoma directly invades into the dermis or epidermis without skin ulceration",
+      "Invasive carcinoma invades into the dermis without skin ulceration": {
+        "Invasive carcinoma invades into the dermis without skin ulceration": [
+          "Invasive carcinoma directly invades into the dermis or epidermis without skin ulceration",
           "The invasive carcinoma extends directly into the dermis or epidermis, without ulceration",
           "Invasive carcinoma infiltrates the dermal or epidermal layers in the absence of skin ulceration",
           "There is direct tumor invasion into the dermis or epidermis, yet no skin ulcer is present",
@@ -2460,9 +2407,9 @@
           "Tumor infiltration into the dermis or epidermis occurs without any resultant skin ulcer"
         ]
       },
-      "invasive carcinoma invades into the dermis with skin ulceration": {
-        "invasive carcinoma invades into the dermis with skin ulceration": [
-          "invasive carcinoma directly invades into the dermis or epidermis with skin ulceration(classified as pT4b)",
+      "Invasive carcinoma invades into the dermis with skin ulceration": {
+        "Invasive carcinoma invades into the dermis with skin ulceration": [
+          "Invasive carcinoma directly invades into the dermis or epidermis with skin ulceration (classified as pT4b)",
           "The invasive carcinoma extends directly into the dermis or epidermis, accompanied by skin ulceration",
           "Invasive carcinoma infiltrates the dermal or epidermal layers with concomitant skin ulceration",
           "The tumor directly invades the dermis or epidermis, and skin ulcers are present",
@@ -2527,13 +2474,13 @@
           "DCIS involves nipple epidermis (Paget disease of the nipple)",
           "DCIS involving the nipple epidermis (Paget disease of the nipple)",
           "DCIS with involvement of the nipple epidermis, consistent with Paget disease",
-          "Nipple epidermis involved by DCIS (Paget’s disease of the nipple)",
-          "DCIS extends into the nipple epidermis (Paget disease)",
-          "DCIS with pagetoid spread to the nipple epidermis",
           "Paget disease of the nipple",
           "Paget disease involving the nipple epidermis",
           "Nipple epidermal involvement by in situ carcinoma (Paget disease)",
           "Paget’s disease with intraepidermal carcinoma cells in the nipple",
+          "Nipple epidermis involved by DCIS (Paget’s disease of the nipple)",
+          "DCIS extends into the nipple epidermis (Paget disease)",
+          "DCIS with pagetoid spread to the nipple epidermis",
           "Epidermal involvement of the nipple by DCIS, i.e., nipple Paget disease",
           "DCIS present in the nipple epidermis (nipple Paget disease)"
         ]
@@ -2647,7 +2594,7 @@
         "label": "B",
         "text": "No",
         "classnames": [
-          "Non-surgical margin"
+          "Tissue Margin"
         ],
         "folders": [
           "NonSurgicalmargin"
@@ -2667,13 +2614,12 @@
           "Tumor resection margin",
           "Margin of resection",
           "Surgical excision boundary",
-          "Excision Margin",
           "Excision Margins",
           "Surgical Margins",
           "Margins, Surgical",
           "Margin, Surgical",
-          "Surgical Margin",
           "Resection Margin",
+          "Cut Margin",
           "Margin, Resection",
           "Margins, Resection",
           "Resection Margins",
@@ -2681,22 +2627,19 @@
           "Excision Border",
           "Tumor Resection Margin",
           "Cutting Edge",
-          "Cut Margin",
           "Surgical Edge",
-          "ink-stained surgical margin line",
-          "ink-stained margin line",
-          "ink staining on the margin line",
-          "marked Margin",
-          "stained Margin",
-          "tagged Margin"
+          "Ink-stained surgical margin line",
+          "Ink-stained margin line",
+          "Ink staining on the margin line",
+          "Marked Margin",
+          "Stained Margin",
+          "Tagged Margin"
         ]
       },
-      "Non-surgical margin": {
-        "Non-surgical margin": [
+      "Tissue Margin": {
+        "Tissue Margin": [
           "Tissue Margin",
           "Tissue Edge",
-          "Specimen Edge",
-          "Specimen Margin",
           "Peripheral Margin",
           "Peripheral Edge",
           "Tissue Periphery",
@@ -2716,7 +2659,7 @@
         "label": "A",
         "text": "Yes",
         "classnames": [
-          "Malignant Tumor Cells"
+          "Carcinoma"
         ],
         "folders": [
           "Margintumor"
@@ -2735,47 +2678,47 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "Malignant Tumor Cells": {
-        "Malignant Tumor Cells": [
+      "Carcinoma": {
+        "Carcinoma": [
           "Malignant Tumor Cells",
           "Cancer Cells, Breast",
           "Malignant Cancer Cells",
           "Breast Carcinoma Cells",
           "Mammary Tumor Cells",
           "Mammary Carcinoma Cells",
-          "Tumor Cells, Mammary",
-          "Breast Cancer Cells",
-          "Mammary Cancer Cells",
-          "Malignant Mammary Tumor Cells",
-          "Human Mammary Cancer Cells",
           "Human Breast Cancer Cells",
           "Breast Neoplastic Cells",
           "Malignant Breast Neoplastic Cells",
           "Human Mammary Tumor Cells",
           "Human Breast Tumor Cells",
-          "carcinoma",
-          "Breast Cancer",
-          "Cancer, Breast",
-          "Cancer of Breast",
-          "Cancer of the Breast",
-          "Malignant Neoplasm of Breast",
+          "Carcinoma",
           "Breast Malignant Neoplasm",
           "Breast Malignant Neoplasms",
           "Malignant Tumor of Breast",
           "Breast Malignant Tumor",
           "Breast Malignant Tumors",
           "Mammary Cancer",
-          "Cancer, Mammary",
-          "Cancers, Mammary",
-          "Mammary Cancers",
-          "Breast Carcinoma",
-          "Breast Carcinomas",
           "Carcinoma, Breast",
           "Carcinomas, Breast",
           "Mammary Carcinoma, Human",
           "Carcinoma, Human Mammary",
           "Carcinomas, Human Mammary",
           "Human Mammary Carcinomas",
+          "Tumor Cells, Mammary",
+          "Breast Cancer Cells",
+          "Mammary Cancer Cells",
+          "Malignant Mammary Tumor Cells",
+          "Human Mammary Cancer Cells",
+          "Breast Cancer",
+          "Cancer, Breast",
+          "Cancer of Breast",
+          "Cancer of the Breast",
+          "Malignant Neoplasm of Breast",
+          "Cancer, Mammary",
+          "Cancers, Mammary",
+          "Mammary Cancers",
+          "Breast Carcinoma",
+          "Breast Carcinomas",
           "Mammary Carcinomas, Human",
           "Human Mammary Carcinoma",
           "Breast Neoplasm, Malignant",
@@ -2787,13 +2730,13 @@
           "Benign tissue",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue",
+          "Benign breast tissue",
           "Normal Mammary Gland Tissue",
           "Normal Mammary Gland",
           "Benign Neoplasm, Breast",
@@ -2815,7 +2758,7 @@
         "label": "A",
         "text": "Yes",
         "classnames": [
-          "tumor-associated stroma"
+          "Tumor-associated stroma"
         ],
         "folders": [
           "Tumorstroma"
@@ -2834,31 +2777,23 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "tumor-associated stroma": {
-        "tumor-associated stroma": [
-          "tumor-associated stroma",
-          "cancer-associated stroma",
-          "tumor-associated stromal tissue",
-          "cancer-associated stromal tissue",
-          "stromal cells",
-          "neoplastic stromal tissue",
-          "malignant stromal environment",
-          "carcinoma-related stroma",
-          "tumor stroma",
-          "cancer stroma",
-          "Peritumoral stroma"
+      "Tumor-associated stroma": {
+        "Tumor-associated stroma": [
+          "Tumor-associated stroma",
+          "Cancer-associated stroma",
+          "Cancer-associated stromal tissue",
+          "Cancer stroma",
+          "Tumor stroma",
+          "Carcinoma-related stroma",
+          "Tumor-associated stromal tissue"
         ]
       },
       "Benign stroma": {
         "Benign stroma": [
-          "Benign stroma",
           "Benign stromal tissue",
           "Non-tumor stroma",
-          "Non-neoplastic stromal tissue",
           "Normal stromal environment",
-          "Non-malignant stromal region",
-          "Healthy fibrous matrix",
-          "Non-cancerous stroma"
+          "Healthy fibrous matrix"
         ]
       }
     }
@@ -2884,7 +2819,7 @@
         "label": "B",
         "text": "Tumor cells",
         "classnames": [
-          "Malignant Tumor Cells"
+          "Tumor Cells"
         ],
         "folders": [
           "TilesTumorCell"
@@ -2905,8 +2840,8 @@
           "Tumor-infiltrating lymphocytes (TILs)"
         ]
       },
-      "Malignant Tumor Cells": {
-        "Malignant Tumor Cells": [
+      "Tumor Cells": {
+        "Tumor Cells": [
           "Malignant Tumor Cells",
           "Cancer Cells, Breast",
           "Malignant Cancer Cells",
@@ -2915,20 +2850,14 @@
           "Mammary Carcinoma Cells",
           "Tumor Cells, Mammary",
           "Breast Cancer Cells",
-          "Mammary Cancer Cells",
-          "Malignant Mammary Tumor Cells",
-          "Human Mammary Cancer Cells",
           "Human Breast Cancer Cells",
           "Breast Neoplastic Cells",
           "Malignant Breast Neoplastic Cells",
           "Human Mammary Tumor Cells",
           "Human Breast Tumor Cells",
-          "carcinoma",
+          "Carcinoma",
           "Breast Cancer",
           "Cancer, Breast",
-          "Cancer of Breast",
-          "Cancer of the Breast",
-          "Malignant Neoplasm of Breast",
           "Breast Malignant Neoplasm",
           "Breast Malignant Neoplasms",
           "Malignant Tumor of Breast",
@@ -2937,9 +2866,6 @@
           "Mammary Cancer",
           "Cancer, Mammary",
           "Cancers, Mammary",
-          "Mammary Cancers",
-          "Breast Carcinoma",
-          "Breast Carcinomas",
           "Carcinoma, Breast",
           "Carcinomas, Breast",
           "Mammary Carcinoma, Human",
@@ -2948,6 +2874,15 @@
           "Human Mammary Carcinomas",
           "Mammary Carcinomas, Human",
           "Human Mammary Carcinoma",
+          "Mammary Cancer Cells",
+          "Malignant Mammary Tumor Cells",
+          "Human Mammary Cancer Cells",
+          "Cancer of Breast",
+          "Cancer of the Breast",
+          "Malignant Neoplasm of Breast",
+          "Mammary Cancers",
+          "Breast Carcinoma",
+          "Breast Carcinomas",
           "Breast Neoplasm, Malignant",
           "Malignant Mammary Neoplasm"
         ]
@@ -2965,7 +2900,7 @@
         "label": "A",
         "text": "Lymphoid tissue",
         "classnames": [
-          "lymphoid tissue"
+          "Lymphoid tissue"
         ],
         "folders": [
           "LymphnodenonTumor",
@@ -2976,7 +2911,7 @@
         "label": "B",
         "text": "Fat",
         "classnames": [
-          "adipose"
+          "Fat"
         ],
         "folders": [
           "Lymphnodefat"
@@ -2985,8 +2920,8 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "lymphoid tissue": {
-        "lymphoid tissue": [
+      "Lymphoid tissue": {
+        "Lymphoid tissue": [
           "Lymphoid Tissues",
           "Lymphatic tissue",
           "Tissue, Lymphoid",
@@ -3001,16 +2936,16 @@
           "Lymphoid stroma"
         ]
       },
-      "adipose": {
-        "adipose": [
-          "adipose",
-          "adipose tissue",
-          "adipocytes",
-          "fat",
-          "fat cells",
-          "Tissue,Adipose",
+      "Fat": {
+        "Fat": [
+          "Adipose",
+          "Adipose tissue",
+          "Adipocytes",
+          "Fat",
+          "Fat cells",
+          "Tissue, Adipose",
           "Fatty Tissue",
-          "Tissue,Fatty"
+          "Tissue, Fatty"
         ]
       }
     }
@@ -3047,7 +2982,7 @@
     "prompt": {
       "Carcinoma": {
         "Carcinoma": [
-          "carcinoma",
+          "Carcinoma",
           "Breast Cancer",
           "Cancer, Breast",
           "Cancer of Breast",
@@ -3081,13 +3016,13 @@
           "Benign tissue",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "normal tissue",
-          "non-neoplastic tissue",
+          "Normal tissue",
+          "Non-neoplastic tissue",
           "Unremarkable tissue",
           "Histologically unremarkable",
           "Within normal limits (WNL)",
           "Normal histology",
-          "benign breast tissue",
+          "Benign breast tissue",
           "Normal Mammary Gland Tissue",
           "Normal Mammary Gland",
           "Benign Neoplasm, Breast",
@@ -3109,7 +3044,7 @@
         "label": "A",
         "text": "Invasive breast",
         "classnames": [
-          "Invasive Breast"
+          "Invasive breast"
         ],
         "folders": [
           "IDC",
@@ -3131,8 +3066,8 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "Invasive Breast": {
-        "Invasive Breast": [
+      "Invasive breast": {
+        "Invasive breast": [
           "Invasive Breast",
           "Invasive Breast Cancer",
           "Invasive Carcinoma of the Breast",
@@ -3208,26 +3143,26 @@
           "Ductal carcinoma in situ",
           "Ductal carcinoma, noninfiltrating, NOS",
           "Intraductal Carcinoma, Noninfiltrating",
-          "Carcinoma, Noninfiltrating Intraductal",
           "Carcinomas, Noninfiltrating Intraductal",
           "Intraductal Carcinomas, Noninfiltrating",
           "Noninfiltrating Intraductal Carcinoma",
-          "Noninfiltrating Intraductal Carcinomas",
-          "Carcinoma, Intraductal",
           "Carcinomas, Intraductal",
           "Intraductal Carcinoma",
           "Intraductal Carcinomas",
           "Ductal Carcinoma In Situ",
+          "Carcinoma, Intraductal",
+          "Carcinoma, Noninfiltrating Intraductal",
           "DCIS",
           "In Situ Ductal Carcinoma",
           "Non-Invasive Ductal Carcinoma",
-          "Intraductal Carcinoma In Situ"
+          "Intraductal Carcinoma In Situ",
+          "Noninfiltrating Intraductal Carcinomas"
         ]
       },
       "Tis(Paget)": {
         "Tis(Paget)": [
           "Tis(Paget)",
-          "Paget disease of the nipple not associated with invasive carcinoma and/or carcinoma in situ(DCIS and/or LCIS) in the underlying breast parenchyma",
+          "Paget disease of the nipple not associated with invasive carcinoma and/or carcinoma in situ (DCIS and/or LCIS) in the underlying breast parenchyma",
           "Paget disease of the nipple unaccompanied by any invasive carcinoma or in situ carcinoma (DCIS or LCIS) within the breast parenchyma",
           "Pure Paget’s disease of the nipple without underlying invasive or noninvasive carcinoma in the breast",
           "Paget’s disease of the nipple, with no evidence of concomitant invasive cancer or carcinoma in situ (DCIS/LCIS) in the breast tissue",
@@ -3275,7 +3210,7 @@
       "T4a": {
         "T4a": [
           "T4a",
-          "Extension to chest wall (does not include pectoralis  muscle invasion only)",
+          "Extension to chest wall (does not include pectoralis muscle invasion only)",
           "Tumor extends to the chest wall (excluding isolated pectoralis muscle involvement)",
           "Invasion into the chest wall proper (not just into the pectoralis muscle)",
           "Chest wall extension, excluding pectoralis muscle-only invasion",
@@ -3326,7 +3261,7 @@
         "label": "B",
         "text": "No",
         "classnames": [
-          "Skin is present and uninvolved"
+          "Skin is free of carcinoma"
         ],
         "folders": [
           "SkinPresentUninvolved"
@@ -3351,8 +3286,8 @@
           "Ulceration, ipsilateral cutaneous satellites, or edematous skin changes (including peau d’orange)"
         ]
       },
-      "Skin is present and uninvolved": {
-        "Skin is present and uninvolved": [
+      "Skin is free of carcinoma": {
+        "Skin is free of carcinoma": [
           "Skin is present and uninvolved",
           "Skin is present and free of tumor involvement",
           "Skin is included and remains uninfiltrated by carcinoma",
@@ -3449,14 +3384,14 @@
       "Benign": {
         "Benign": [
           "Benign tissue",
+          "Normal tissue",
+          "Histologically unremarkable",
+          "Normal histology",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "Normal tissue",
           "Non-neoplastic tissue",
           "Unremarkable tissue",
-          "Histologically unremarkable",
           "Within normal limits (WNL)",
-          "Normal histology",
           "Benign breast tissue"
         ]
       }
@@ -3499,7 +3434,7 @@
           "Uniform, complete HER2 membranous rim",
           "Continuous, encircling HER2 membrane staining",
           "Ring-like, circumferential HER2 membrane reactivity",
-          "Chicken-wire” pattern of complete HER2 membranous staining",
+          "Chicken-wire pattern of complete HER2 membranous staining",
           "Fully circumferential HER2 membrane contour",
           "Diffuse, continuous HER2 membranous rim around the cell",
           "Complete, continuous HER2 membrane outline",
@@ -3544,7 +3479,7 @@
         "label": "A",
         "text": "None",
         "classnames": [
-          "None HER2 membrane staining"
+          "No HER2 membrane staining"
         ],
         "folders": [
           "Her23ANone"
@@ -3593,9 +3528,9 @@
     ],
     "correct_type": "max",
     "prompt": {
-      "None HER2 membrane staining": {
-        "None HER2 membrane staining": [
-          "None HER2 membrane staining",
+      "No HER2 membrane staining": {
+        "No HER2 membrane staining": [
+          "No HER2 membrane staining",
           "No HER2 membrane staining (intensity 0)",
           "Absent HER2 membranous immunoreactivity",
           "No detectable HER2 membrane signal in tumor cells",
@@ -3608,22 +3543,21 @@
         "Faint HER2 membrane staining": [
           "Faint HER2 membrane staining",
           "Barely perceptible HER2 membrane staining",
-          "Incomplete and faint HER2 membranous reactivity",
+          "Faint HER2 membranous reactivity",
           "Very faint HER2 membranous blush, hardly discernible",
           "Trace-level HER2 membrane staining at high power",
-          "Subtle HER2 membrane tint without convincing rim",
+          "Subtle HER2 membrane staining",
           "Barely visible HER2 membranous signal",
-          "Dim, patchy HER2 membrane staining"
+          "Dim HER2 membrane staining"
         ]
       },
       "Weak HER2 membrane staining": {
         "Weak HER2 membrane staining": [
           "Weak HER2 membrane staining",
           "Low-intensity HER2 membranous staining",
-          "Light but definite HER2 membranous reactivity",
-          "Weak, uneven HER2 membrane rim",
           "Subdued HER2 membrane intensity",
           "Pale but discernible HER2 membrane signal",
+          "Light but definite HER2 membranous reactivity",
           "Weak HER2 staining"
         ]
       },
@@ -3632,7 +3566,7 @@
           "Moderate HER2 membrane staining",
           "Intermediate-intensity HER2 membranous staining",
           "Moderately strong HER2 membrane staining",
-          "Moderate, uniform HER2 membranous rim",
+          "Moderate HER2 membranous staining",
           "Intermediate HER2 membrane reactivity across tumor cells",
           "Moderately intense HER2 membrane signal, clearly visible",
           "Definite, intermediate-strength HER2 membrane staining"
@@ -3682,6 +3616,9 @@
     "prompt": {
       "Malignant Tumor Cells": {
         "Malignant Tumor Cells": [
+          "Malignant Tumor Cells",
+          "Cancer Cells, Breast",
+          "Malignant Cancer Cells",
           "Breast Carcinoma Cells",
           "Mammary Tumor Cells",
           "Mammary Carcinoma Cells",
@@ -3824,6 +3761,9 @@
     "prompt": {
       "Malignant Tumor Cells": {
         "Malignant Tumor Cells": [
+          "Malignant Tumor Cells",
+          "Cancer Cells, Breast",
+          "Malignant Cancer Cells",
           "Breast Carcinoma Cells",
           "Mammary Tumor Cells",
           "Mammary Carcinoma Cells",
@@ -3916,9 +3856,9 @@
         "PR-positive staining": [
           "Tumor cell nucleus shows PR-positive staining",
           "Tumor cell nucleus exhibits PR positivity",
-          "This tumor cell shows positive nuclear staining for PR",
           "PR immunoreactivity is present in this tumor cell nucleus",
-          "PR staining is observed in the nucleus of this tumor cell"
+          "PR staining is observed in the nucleus of this tumor cell",
+          "This tumor cell shows positive nuclear staining for PR"
         ]
       },
       "PR-negative staining": {
@@ -3966,6 +3906,9 @@
     "prompt": {
       "Malignant Tumor Cells": {
         "Malignant Tumor Cells": [
+          "Malignant Tumor Cells",
+          "Cancer Cells, Breast",
+          "Malignant Cancer Cells",
           "Breast Carcinoma Cells",
           "Mammary Tumor Cells",
           "Mammary Carcinoma Cells",
@@ -4011,14 +3954,14 @@
       "Benign": {
         "Benign": [
           "Benign tissue",
+          "Normal tissue",
+          "Histologically unremarkable",
+          "Normal histology",
           "Non-malignant tissue",
           "Normal breast tissue",
-          "Normal tissue",
           "Non-neoplastic tissue",
           "Unremarkable tissue",
-          "Histologically unremarkable",
           "Within normal limits (WNL)",
-          "Normal histology",
           "Benign breast tissue"
         ]
       }
@@ -4059,7 +4002,7 @@
           "Tumor cell nucleus shows Ki-67-positive staining",
           "Tumor cell nucleus exhibits Ki-67 positivity",
           "This tumor cell shows positive nuclear staining for Ki-67",
-          "Ki-67 immunoreactivity is Present in this tumor cell nucleus",
+          "Ki-67 immunoreactivity is present in this tumor cell nucleus",
           "Ki-67 staining is observed in the nucleus of this tumor cell"
         ]
       },
